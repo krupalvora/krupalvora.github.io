@@ -24,6 +24,7 @@ need to touch the layout or styles.
 | `robots.txt`, `sitemap.xml` | SEO crawl directives. |
 | `assets/` | Headshot (`kv_headshot.jpg`), OG image (`kv_og.jpg`), resume PDF, brand logos. |
 | `build-resume/` | Resume builder at `/build-resume` - see below. Self-contained (`index.html`, `app.js`, `builder.css`); reuses the site's design tokens from `styles.css`. |
+| `nishchit/`, `nischit/` | Old addresses of Nischint. Each page (`index`, `install`, `privacy`) redirects to the same page on [nischintrail.in](https://nischintrail.in/), keeping the query and hash. An extension up to 1.2.1 runs only here; its version goes along as `?oldext=` so the new site asks for an update. Not in the sitemap. |
 
 ## Resume builder - `/build-resume`
 

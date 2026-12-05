@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Nischint has moved to nischintrail.in</title>
+  <meta name="robots" content="noindex" />
+  <link rel="canonical" href="https://nischintrail.in/" />
+  <noscript><meta http-equiv="refresh" content="0; url=https://nischintrail.in/" /></noscript>
+  <script>
+    // Old address of Nischint. Keep the query and hash. Extensions up to 1.2.1 run only on this address
+    // and mark the page; pass their version on so the new site asks for an update, not an install.
+    var q = new URLSearchParams(location.search), v = document.documentElement.dataset.nishchitExtension;
+    if (v) q.set('oldext', v);
+    location.replace('https://nischintrail.in/' + (q.toString() ? '?' + q : '') + location.hash);
+  </script>
+</head>
+<body>
+  <p>Nischint has moved to <a href="https://nischintrail.in/">nischintrail.in</a>.</p>
+</body>
+</html>
